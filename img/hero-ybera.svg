@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="hero-svg-title">
+  <title id="hero-svg-title">Ilustração editorial de autocuidado e brilho dourado Ybera</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE2"/>
+      <stop offset="55%" stop-color="#EFE1CB"/>
+      <stop offset="100%" stop-color="#E2C8A4"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FFF9EB" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#F5D59B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E2C8A4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldBottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4D38A"/>
+      <stop offset="45%" stop-color="#C88A2E"/>
+      <stop offset="100%" stop-color="#8B5816"/>
+    </linearGradient>
+    <linearGradient id="amberGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFAB53"/>
+      <stop offset="100%" stop-color="#9A611C"/>
+    </linearGradient>
+    <linearGradient id="stoneBlock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="100%" stop-color="#E8DAC5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="720" fill="url(#bgGrad)"/>
+  <rect width="600" height="720" fill="url(#sunGlow)"/>
+
+  <!-- Architectural arch -->
+  <path d="M90 640 V260 C90 144 184 50 300 50 C416 50 510 144 510 260 V640 Z" fill="#FBF7F0" opacity="0.55"/>
+  <path d="M120 640 V270 C120 170 201 89 300 89 C399 89 480 170 480 270 V640 Z" fill="none" stroke="#C88A2E" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Botanical leaves shadow -->
+  <g fill="#B68A52" opacity="0.16">
+    <path d="M470 70 C430 130 415 210 438 290 C465 225 495 155 470 70 Z"/>
+    <path d="M525 115 C470 160 445 230 458 300 C495 250 532 185 525 115 Z"/>
+    <path d="M415 95 C388 150 385 218 415 275 C428 215 432 150 415 95 Z"/>
+  </g>
+
+  <!-- Travertine Pedestal -->
+  <rect x="88" y="492" width="424" height="148" rx="18" fill="url(#stoneBlock)"/>
+  <rect x="88" y="492" width="424" height="12" rx="6" fill="#FFFFFF" opacity="0.65"/>
+  <ellipse cx="220" cy="492" rx="95" ry="14" fill="#B5936B" opacity="0.18"/>
+  <ellipse cx="386" cy="496" rx="74" ry="11" fill="#B5936B" opacity="0.2"/>
+
+  <!-- Tall Luxury Serum Bottle -->
+  <g transform="translate(155, 228)">
+    <rect x="38" y="0" width="44" height="38" rx="6" fill="#261D17"/>
+    <rect x="44" y="38" width="32" height="18" fill="#C88A2E"/>
+    <rect x="10" y="56" width="100" height="208" rx="22" fill="url(#goldBottle)"/>
+    <rect x="20" y="72" width="14" height="174" rx="7" fill="#FFF7E6" opacity="0.34"/>
+    <rect x="24" y="108" width="72" height="96" rx="10" fill="#FBF7F0" opacity="0.92"/>
+    <line x1="36" y1="138" x2="84" y2="138" stroke="#C88A2E" stroke-width="2"/>
+    <line x1="42" y1="154" x2="78" y2="154" stroke="#6E5D52" stroke-width="1.5" opacity="0.6"/>
+    <circle cx="60" cy="178" r="7" fill="#C88A2E" opacity="0.8"/>
+  </g>
+
+  <!-- Cream Jar -->
+  <g transform="translate(318, 368)">
+    <rect x="6" y="0" width="128" height="26" rx="10" fill="#261D17"/>
+    <rect x="14" y="4" width="112" height="5" rx="2.5" fill="#C88A2E" opacity="0.7"/>
+    <rect x="0" y="24" width="140" height="102" rx="20" fill="url(#amberGlass)"/>
+    <rect x="14" y="34" width="16" height="80" rx="8" fill="#FFF8EB" opacity="0.28"/>
+    <rect x="24" y="46" width="92" height="56" rx="8" fill="#FBF7F0" opacity="0.9"/>
+    <line x1="40" y1="68" x2="100" y2="68" stroke="#C88A2E" stroke-width="2"/>
+    <line x1="48" y1="82" x2="92" y2="82" stroke="#6E5D52" stroke-width="1.5" opacity="0.55"/>
+  </g>
+
+  <!-- Golden Sparkles -->
+  <g fill="#C88A2E">
+    <path d="M132 162 L136 174 L148 178 L136 182 L132 194 L128 182 L116 178 L128 174 Z" opacity="0.8"/>
+    <path d="M446 250 L449 258 L457 261 L449 264 L446 272 L443 264 L435 261 L443 258 Z" opacity="0.7"/>
+    <circle cx="290" cy="148" r="4" opacity="0.5"/>
+  </g>
+</svg>
